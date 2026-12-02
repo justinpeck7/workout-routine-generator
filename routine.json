@@ -5,7 +5,7 @@
       "incline_dumbbell_press",
       "bent_over_row",
       "wide_grip_pullups",
-      "barbell_curl",
+      "dumbbell_curl",
       "skullcrusher"
     ],
     "barbell_bench": {
@@ -77,14 +77,14 @@
     "wide_grip_pullups": {
       "type": "body",
       "rest": "90-120 seconds",
-      "notes": ["Add 10 lbs", "3 sets of 8 if climbing"],
+      "notes": ["Add 25 lbs", "3 sets of 8 if climbing"],
       "working_sets": {
         "sets": 4,
-        "reps": 10
+        "reps": 12
       }
     },
-    "barbell_curl": {
-      "type": "barbell_ez_curl",
+    "dumbbell_curl": {
+      "type": "dumbbell",
       "rest": "90-120 seconds",
       "notes": ["2 sets of 8 if climbing"],
       "warmup": [
@@ -99,7 +99,7 @@
       }
     },
     "skullcrusher": {
-      "type": "barbell_ez_curl",
+      "type": "dumbbell",
       "rest": "90-120 seconds",
       "warmup": [
         {
@@ -118,8 +118,7 @@
       "squat",
       "romanian_deadlift",
       "neck_extensions_and_retractions",
-      "ab_tuck",
-      "hip_thrusts"
+      "ab_tuck"
     ],
     "squat": {
       "type": "barbell_standard",
@@ -197,7 +196,7 @@
       "dips",
       "chest_supported_rows",
       "dumbbell_lateral_raise",
-      "seated_incline_dumbbell_curl"
+      "hammer_curl"
     ],
     "incline_barbell_bench": {
       "type": "barbell_standard",
@@ -241,6 +240,7 @@
       }
     },
     "dips": {
+      "notes": ["Add 10 lbs"],
       "type": "body",
       "rest": "60-90 seconds",
       "working_sets": {
@@ -283,7 +283,7 @@
         "reps": 10
       }
     },
-    "seated_incline_dumbbell_curl": {
+    "hammer_curl": {
       "type": "dumbbell",
       "rest": "60-90 seconds",
       "notes": ["Skip if climbing"],

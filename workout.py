@@ -71,16 +71,16 @@ def create_routine(routine_cfg, weights_cfg, deload=False):
 
                     bar_weight = weights_cfg["barbells"][workout_cfg["type"]]
 
-                    if workout_cfg.get("warmup", None):
-                        steps.append("Warmup:")
+                    # if workout_cfg.get("warmup", None):
+                    #     steps.append("Warmup:")
 
-                        for warmup_step in workout_cfg["warmup"]:
-                            warmup_weight = math.ceil(
-                                warmup_step["ratio"] * workout_weight
-                            )
-                            steps.append(
-                                f"- [ ] {warmup_step['reps']} reps of ~{warmup_weight} lbs ({get_plates(warmup_weight, bar_weight)})"
-                            )
+                    #     for warmup_step in workout_cfg["warmup"]:
+                    #         warmup_weight = math.ceil(
+                    #             warmup_step["ratio"] * workout_weight
+                    #         )
+                    #         steps.append(
+                    #             f"- [ ] {warmup_step['reps']} reps of ~{warmup_weight} lbs ({get_plates(warmup_weight, bar_weight)})"
+                    #         )
 
                     steps.append(
                         f"\nWorking Sets: {sets} sets of {reps} at {workout_weight} lbs ({get_plates(workout_weight, bar_weight)})"
@@ -96,15 +96,15 @@ def create_routine(routine_cfg, weights_cfg, deload=False):
 
                     steps.append("*Dumbbell*")
 
-                    steps.append("Warmup:")
+                    # steps.append("Warmup:")
 
-                    for warmup_step in workout_cfg["warmup"]:
-                        warmup_weight = get_dumbbells(
-                            warmup_step["ratio"] * workout_weight
-                        )
-                        steps.append(
-                            f"- [ ] {warmup_step['reps']} reps of ~{warmup_weight} lbs each dumbbell"
-                        )
+                    # for warmup_step in workout_cfg["warmup"]:
+                    #     warmup_weight = get_dumbbells(
+                    #         warmup_step["ratio"] * workout_weight
+                    #     )
+                    #     steps.append(
+                    #         f"- [ ] {warmup_step['reps']} reps of ~{warmup_weight} lbs each dumbbell"
+                    #     )
                     steps.append(
                         f"\nWorking Sets: {sets} sets of {reps} at {get_dumbbells(workout_weight)} lbs each dumbbell"
                     )
@@ -113,14 +113,14 @@ def create_routine(routine_cfg, weights_cfg, deload=False):
 
                 case "body":
                     steps.append("*Body Weight*")
-                    steps.append("Warmup: None")
+                    # steps.append("Warmup: None")
                     steps.append(f"\nWorking Sets: {sets} sets of {reps}")
                     for i in range(sets):
                         steps.append(f"- [ ] Set {i+1}")
 
                 case "band":
                     steps.append("*Band*")
-                    steps.append("Warmup: None")
+                    # steps.append("Warmup: None")
                     steps.append(f"\nWorking Sets: {sets} sets of {reps}")
                     for i in range(sets):
                         steps.append(f"- [ ] Set {i+1}")
